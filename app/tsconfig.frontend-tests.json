@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "skipLibCheck": true,
+    "types": [
+      "node"
+    ],
+    "rootDir": ".",
+    "outDir": ".frontend-tests",
+    "noEmit": false,
+    "declaration": false,
+    "sourceMap": false,
+    "verbatimModuleSyntax": true
+  },
+  "include": [
+    "src/lib/repositoryTreeState.ts",
+    "src/lib/checks.ts",
+    "src/lib/scale.ts",
+    "frontend-tests/repositoryTreeState.test.ts",
+    "frontend-tests/checks.test.ts",
+    "frontend-tests/scale.test.ts",
+    "src/lib/account.ts",
+    "frontend-tests/account.test.ts"
+  ]
+}

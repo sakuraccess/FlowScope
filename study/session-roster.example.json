@@ -1,0 +1,40 @@
+{
+  "schema": "flowscope-session-roster-v1",
+  "note": [
+    "Synthetic example only. Copy this file to study/session-roster.json before collecting or analysing local study data.",
+    "Replace every EXAMPLE-* entry with a pseudonymous local code. Never record a name, email address, signature or identity key here.",
+    "optionalConsent copies the participant's yes/no choices on the three optional consent items, 5 (audio recording), 6 (quotations) and 7 (Claude-assisted analysis of the text of the session record and transcript, direct identifiers removed, after the 15-day withdrawal period); the signed form itself stays apart from the study data.",
+    "label is optional: the name used for this participant in the analysis report and the thesis tables (default: P1, P2, … in the order of the sessions).",
+    "setup records, per Part, the fixed model and effort checked before handoff (the exported transcript also names the model).",
+    "Store the participant-code mapping according to the approved study data-management procedure."
+  ],
+  "sessions": {
+    "EXAMPLE-PARTICIPANT": {
+      "role": "participant",
+      "reason": "Synthetic example of a consenting participant session.",
+      "optionalConsent": {
+        "recording": true,
+        "quotations": false,
+        "claudeAnalysis": false
+      },
+      "setup": {
+        "A": {
+          "model": "EXAMPLE-MODEL",
+          "effort": "EXAMPLE-EFFORT"
+        },
+        "B": {
+          "model": "EXAMPLE-MODEL",
+          "effort": "EXAMPLE-EFFORT"
+        }
+      }
+    },
+    "EXAMPLE-RESEARCHER": {
+      "role": "researcher",
+      "reason": "Synthetic example of a researcher-operated run, excluded from participant findings."
+    },
+    "EXAMPLE-PILOT": {
+      "role": "pilot-test",
+      "reason": "Synthetic example of a technical rehearsal, excluded from participant findings."
+    }
+  }
+}

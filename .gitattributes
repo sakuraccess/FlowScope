@@ -1,0 +1,6 @@
+# LF line endings for scripts and data read inside the Linux study image.
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf

@@ -1,0 +1,35 @@
+# Build context of the study image. Everything is excluded by default and only
+# the paths re-included below enter the image: task metadata (meta.json),
+# analysis tools, study documents and session data stay on the researcher host.
+# docker/check_boundary.py verifies this whitelist.
+**
+
+# Instrument: hooks, settings and output style
+!instrument/
+!instrument/**
+
+# Participant task sheets only
+!datasets/
+!datasets/instances/
+!datasets/instances/*/
+!datasets/instances/*/TASK.md
+
+# Image definition
+!docker/
+!docker/Dockerfile
+
+# Bridge and built participant UI
+!app/
+!app/server.py
+!app/dist/
+!app/dist/**
+
+# Excluded again (the last matching pattern wins): caches, instrument tests,
+# runtime state and local approvals
+**/__pycache__
+**/.DS_Store
+instrument/tests
+instrument/tests/**
+instrument/flowscope
+instrument/flowscope/**
+instrument/settings.local.json

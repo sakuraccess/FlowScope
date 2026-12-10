@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use FlowScope, please cite it as below."
+title: "Flow Experience in Vibe Coding through Challenge-Skill Balance"
+authors:
+  - family-names: "Zhao"
+    given-names: "Yinuo"
+    affiliation: "University of Helsinki"
+repository-code: "https://github.com/sakuraccess/FlowScope"
+license: MIT

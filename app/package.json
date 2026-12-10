@@ -1,0 +1,32 @@
+{
+  "name": "flowscope-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "test:frontend": "tsc -p tsconfig.frontend-tests.json && node --test .frontend-tests/frontend-tests/repositoryTreeState.test.js .frontend-tests/frontend-tests/checks.test.js .frontend-tests/frontend-tests/scale.test.js .frontend-tests/frontend-tests/account.test.js"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/xterm": "^6.0.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-markdown": "^10.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "autoprefixer": "^10.5.4",
+    "oxlint": "^1.71.0",
+    "postcss": "^8.5.19",
+    "tailwindcss": "3.4.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1"
+  }
+}
